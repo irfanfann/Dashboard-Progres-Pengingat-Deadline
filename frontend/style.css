@@ -1,0 +1,297 @@
+* {
+  box-sizing: border-box;
+  font-family: system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 16px;
+  background: #ffffff;
+  color: #1e293b;
+}
+
+.dashboard {
+  max-width: 1040px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #8AD6D1;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.reminder-banner {
+  background: #ffffff;
+  border: 1px solid #FF8C52;
+  border-radius: 8px;
+  padding: 12px 14px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.reminder-badge {
+  background: #FF8C52;
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 5px;
+  margin-right: 6px;
+}
+
+.reminder-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.top-bar,
+.filter-controls,
+.filter-buttons,
+.form-row,
+.section-title-row,
+.item-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.top-bar,
+.section-title-row {
+  justify-content: space-between;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.filter-group label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #359FA0;
+}
+
+h1, h2, h3, p {
+  margin: 0;
+}
+
+h1 {
+  font-size: 1.4rem;
+  color: #359FA0;
+}
+
+h2 {
+  font-size: 1.05rem;
+  color: #359FA0;
+  margin-bottom: 10px;
+}
+
+h3 {
+  font-size: 0.95rem;
+}
+
+.subtitle,
+.hint,
+.item-meta {
+  font-size: 0.8rem;
+  color: #64748b;
+}
+
+input, select {
+  padding: 8px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 0.88rem;
+  background: #ffffff;
+}
+
+button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.btn-teal,
+.btn-soft.active-mode,
+.btn-teal.active-mode {
+  background: #359FA0;
+  color: #ffffff;
+}
+
+.btn-soft {
+  background: #8AD6D1;
+  color: #1e293b;
+}
+
+.btn-secondary {
+  background: #e2e8f0;
+  color: #1e293b;
+}
+
+.btn-sm {
+  padding: 5px 9px;
+  font-size: 0.78rem;
+}
+
+.btn-light {
+  background: #ffffff;
+  color: #359FA0;
+  border: 1px solid #359FA0;
+}
+
+.btn-ghost,
+.del-btn:hover {
+  background: transparent;
+  color: #FF8C52;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.stats-grid,
+.main-grid {
+  display: grid;
+  gap: 14px;
+}
+
+.stats-grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.main-grid {
+  grid-template-columns: 1.2fr 1fr;
+}
+
+@media (max-width: 780px) {
+  .stats-grid,
+  .main-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.stat-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  border-left: 4px solid #359FA0;
+}
+
+.stat-card.accent-alert {
+  border-left-color: #FF8C52;
+}
+
+.stat-label {
+  font-size: 0.8rem;
+  color: #64748b;
+  font-weight: 600;
+}
+
+.stat-value {
+  font-size: 1.45rem;
+  color: #359FA0;
+}
+
+.stat-value.warn {
+  color: #FF8C52;
+}
+
+.form-grid,
+.item-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-row > * {
+  flex: 1;
+}
+
+.item-list {
+  list-style: none;
+  padding: 0;
+  max-height: 320px;
+  overflow-y: auto;
+}
+
+.item-list li {
+  border: 1px solid #e2e8f0;
+  border-radius: 7px;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.item-list li.empty {
+  justify-content: center;
+  color: #64748b;
+  font-style: italic;
+  border-style: dashed;
+}
+
+.item-title {
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.item-notes {
+  font-size: 0.82rem;
+  color: #334155;
+  margin-top: 3px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  background: #8AD6D1;
+  color: #1e293b;
+  margin-right: 5px;
+}
+
+.badge-due-today {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.badge-overdue {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.badge-done {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.deadline-item.completed .item-title {
+  text-decoration: line-through;
+  color: #94a3b8;
+}
+
+.del-btn {
+  background: transparent;
+  color: #94a3b8;
+  padding: 4px 6px;
+}
